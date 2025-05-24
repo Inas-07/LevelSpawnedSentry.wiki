@@ -10,7 +10,7 @@
       "WorldEventObjectFilter": "TEST", 
 
 
-      // player offline gear BD persistent id of the sentry
+      // player offline gear DB persistent id of the sentry
       "PlayerOfflineGearDBId": 25, 
 
 
