@@ -1,4 +1,4 @@
-[Optional] TextDB Localization ------->
+[Optional] TextDB Localization is available on the table of contents of the wiki page, which is on the right hand side.
 
 # Template with explanantion
 ```
