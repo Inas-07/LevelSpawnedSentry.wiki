@@ -3,6 +3,27 @@ Make sure that each block:
 * Do not change `name` of each block.
 
 ```
+{ // Added in 1.0.2
+    "SkipLocalization": false,
+    "English": "<color=red>OMG IM SO FKING DEAD</color>",
+    "MaxCharacterLength": 0,
+    "Description": "",
+    "CharacterMetaData": 2,
+    "Mood": 0,
+    "Chinese_Traditional": {
+        "Translation": "",
+        "ShouldTranslate": false
+    },
+    "Chinese_Simplified": {
+        "Translation": "<color=red>他妈的快跑</color>",
+        "ShouldTranslate": false
+    },
+    "ExportVersion": 1,
+    "ImportVersion": 1,
+    "name": "LSS.OnPlayerTargeted.GUIText",
+    "internalEnabled": true,
+    "persistentID": 0
+},
 {
     "SkipLocalization": false,
     "English": "NORMAL",
