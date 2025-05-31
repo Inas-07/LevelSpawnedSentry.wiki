@@ -31,7 +31,8 @@
       "InitialState": {
         "Enabled": true,
         "TargetEnemy": true,
-        "TargetPlayer": false
+        "TargetPlayer": false,
+        "MarkerVisible": true // ADDED IN 1.0.2: LSS marker visibility
       },
 
       "InitialAmmo": 80, 
@@ -55,7 +56,9 @@
   "EnemyID": 0, // If set to any value other than 0, then stop targeting enemy
                 // default: 0 (will target enemy)
   
-  "SustainedEventSlotIndex": 0 // If set to any value > 0, then start targeting player
+  "SustainedEventSlotIndex": 0, // If set to any value > 0, then start targeting player
                                // default: 0 (will not target player)
+
+  "Count": 0 // If == 0, set marker to be visible, otherwise invisible
 }
 ```
