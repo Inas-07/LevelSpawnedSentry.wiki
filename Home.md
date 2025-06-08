@@ -32,7 +32,8 @@
         "Enabled": true,
         "TargetEnemy": true,
         "TargetPlayer": false,
-        "MarkerVisible": true // ADDED IN 1.0.2: LSS marker visibility
+        "MarkerVisible": true, // ADDED IN 1.0.2: LSS marker visibility
+        "CanRefill": true // ADDED IN 1.1.1: if player can give tool-refill to the LSS
       },
 
       "InitialAmmo": 80, 
@@ -59,6 +60,9 @@
   "SustainedEventSlotIndex": 0, // If set to any value > 0, then start targeting player
                                // default: 0 (will not target player)
 
-  "Count": 0 // If == 0, set marker to be visible, otherwise invisible
+  "Count": 0, // If == 0, set marker to be visible, otherwise invisible
+
+  "FogSetting": 0 // If == 0, then refillable; otherwise ( > 0 ) not refillable
+
 }
 ```
